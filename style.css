@@ -1,0 +1,67 @@
+
+body{
+      background-color:#F3E7BC;
+       overflow-x: hidden;
+}
+img{
+    height:190px;
+    width: 300px;
+    position:absolute;
+    top:-30px;
+    left:-15px;
+}
+h2{
+    font-family:cursive;
+    font-size:16px;
+    letter-spacing:5px;
+    font-weight:700px;
+    font-style: italic;
+    position:absolute;
+    top:200px;
+    left:90px;
+}
+h1{
+    font-size:135px;
+    font-weight: 900px;
+    letter-spacing:1.5px;
+    position:relative;
+    top:130px;
+    left:75px;
+}
+p{
+    position:relative;
+    top:20px;
+    left:80px;
+}
+h4{
+    position:relative;
+    top:-5px;
+    left:80px;
+    font-size:25px;
+}
+#number{
+    position:relative;
+    top:-55.5px;
+    left:130px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+}
+#pikachu{
+    position:absolute;
+    top:80px;
+    left:750px;
+    height:500px;
+    
+}
+.ri-menu-line{
+    position:absolute;
+    left:1480px;
+    top:10px;
+    font-size:40px;
+    cursor: pointer;
+}
+#pokeball{
+    position:absolute;
+    top:532px;
+    left:1250px;
+    height:200px;
+}
